@@ -23,7 +23,7 @@ rust_library {
     host_supported: true,
     crate_name: "tracing",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.1.37",
+    cargo_pkg_version: "0.1.40",
     srcs: ["src/lib.rs"],
     edition: "2018",
     features: [
@@ -33,7 +33,6 @@ rust_library {
         "tracing-attributes",
     ],
     rustlibs: [
-        "libcfg_if",
         "libpin_project_lite",
         "libtracing_core",
     ],
@@ -51,12 +50,14 @@ rust_library {
     host_supported: true,
     crate_name: "tracing",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.1.37",
+    cargo_pkg_version: "0.1.40",
     srcs: ["src/lib.rs"],
     edition: "2018",
-    features: ["max_level_off"],
+    features: [
+        "max_level_off",
+        "release_max_level_off",
+    ],
     rustlibs: [
-        "libcfg_if",
         "libpin_project_lite",
         "libtracing_core",
     ],
